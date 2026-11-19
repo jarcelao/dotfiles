@@ -40,9 +40,9 @@ Install the [neovim editor](https://neovim.io/).
 
 This repo contains a neovim configuration built on [AstroNvim](https://docs.astronvim.com/).
 
-### AI Agent: `cursor`
+### AI Agent: `oh-my-pi`
 
-Install the [Cursor agent harness](https://cursor.com/).
+Install the [omp agent harness](https://omp.sh/).
 
 ### Terminal Utilities
 
