@@ -56,6 +56,7 @@ These are other utilities which are helpful for my daily tasks:
 - `hunk` (diff viewer)
 - `jq` (JSON parser)
 - `lazygit` (git tui)
+- `leaf` (mardown viewer tui)
 - `mise` (dev env manager)
 - `pnpm` (fast js package manager)
 - `ripgrep` (fast `grep` alternative)
