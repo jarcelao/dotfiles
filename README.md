@@ -76,3 +76,4 @@ The following are agent skills I use in my daily work. These can be installed wi
 
 - [pstack](https://github.com/cursor/plugins/tree/main/pstack)
 - [mattpocock/skills](https://github.com/mattpocock/skills)
+- [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
