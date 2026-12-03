@@ -56,7 +56,7 @@ These are other utilities which are helpful for my daily tasks:
 - `hunk` (diff viewer)
 - `jq` (JSON parser)
 - `lazygit` (git tui)
-- `leaf` (mardown viewer tui)
+- `leaf` (markdown viewer tui)
 - `mise` (dev env manager)
 - `pnpm` (fast js package manager)
 - `ripgrep` (fast `grep` alternative)
@@ -67,7 +67,7 @@ These are other utilities which are helpful for my daily tasks:
 ## Notes
 
 ### Visuals
-  - My preferred [Nerd Font](https://www.nerdfonts.com/) is JetBrains Mono.
+  - My preferred Nerd Font is [OpenMono Nerd](https://openmono.com/).
   - My preferred color scheme is [Catppuccin Macchiato](https://github.com/catppuccin/catppuccin).
 
 ### Agent Skills
