@@ -40,9 +40,9 @@ Install the [neovim editor](https://neovim.io/).
 
 This repo contains a neovim configuration built on [AstroNvim](https://docs.astronvim.com/).
 
-### AI Agent: `cursor`
+### Agent Harness: `grok`
 
-Install the [Cursor agent harness](https://cursor.com/).
+Install the [Grok Build agent harness](https://grok.com/product/build).
 
 ### Terminal Utilities
 
