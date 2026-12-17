@@ -1,4 +1,4 @@
--- Rebuild parsers whenever nvim-treesitter is installed/updated. Must be registered before vim.pack.add.
+-- Must be registered before vim.pack.add.
 vim.api.nvim_create_autocmd("PackChanged", {
   callback = function(ev)
     local d = ev.data
@@ -22,7 +22,6 @@ local parsers = {
 }
 ts.install(parsers)
 
--- Highlight + indent for any filetype with an installed parser
 vim.api.nvim_create_autocmd("FileType", {
   group = vim.api.nvim_create_augroup("user_treesitter", { clear = true }),
   callback = function(ev)
@@ -34,7 +33,6 @@ vim.api.nvim_create_autocmd("FileType", {
   end,
 })
 
--- Textobjects
 require("nvim-treesitter-textobjects").setup { select = { lookahead = true }, move = { set_jumps = true } }
 local select = require("nvim-treesitter-textobjects.select").select_textobject
 local move = require "nvim-treesitter-textobjects.move"

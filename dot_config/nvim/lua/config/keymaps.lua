@@ -2,11 +2,9 @@ local map = function(mode, lhs, rhs, desc, opts)
   vim.keymap.set(mode, lhs, rhs, vim.tbl_extend("force", { desc = desc, silent = true }, opts or {}))
 end
 
--- Better j/k on wrapped lines
 map({ "n", "x" }, "j", "v:count == 0 ? 'gj' : 'j'", "Down", { expr = true })
 map({ "n", "x" }, "k", "v:count == 0 ? 'gk' : 'k'", "Up", { expr = true })
 
--- Windows
 map("n", "<C-h>", "<C-w>h", "Go to left window")
 map("n", "<C-j>", "<C-w>j", "Go to lower window")
 map("n", "<C-k>", "<C-w>k", "Go to upper window")
@@ -19,7 +17,6 @@ map("n", "<leader>-", "<cmd>split<cr>", "Split below")
 map("n", "<leader>|", "<cmd>vsplit<cr>", "Split right")
 map("n", "<leader>wd", "<C-w>c", "Close window")
 
--- Buffers
 map("n", "]b", "<cmd>bnext<cr>", "Next buffer")
 map("n", "[b", "<cmd>bprevious<cr>", "Previous buffer")
 map("n", "<leader>bb", "<cmd>e #<cr>", "Alternate buffer")
@@ -40,7 +37,6 @@ map("n", "<leader>bo", function()
   end
 end, "Delete other buffers")
 
--- Quickfix / diagnostics
 map("n", "]q", "<cmd>cnext<cr>", "Next quickfix")
 map("n", "[q", "<cmd>cprevious<cr>", "Previous quickfix")
 map("n", "<leader>xq", function()
@@ -50,16 +46,11 @@ end, "Toggle quickfix")
 map("n", "<leader>xd", vim.diagnostic.open_float, "Line diagnostics")
 map("n", "<leader>xl", vim.diagnostic.setloclist, "Diagnostics to loclist")
 
--- Editing
 map("n", "<Esc>", "<cmd>nohlsearch<cr>", "Clear search highlight")
 map({ "n", "x" }, "<leader>w", "<cmd>w<cr>", "Save")
 map("n", "<leader>qq", "<cmd>qa<cr>", "Quit all")
 map("x", "<", "<gv", "Indent left (keep selection)")
 map("x", ">", ">gv", "Indent right (keep selection)")
-map("n", "<A-j>", "<cmd>m .+1<cr>==", "Move line down")
-map("n", "<A-k>", "<cmd>m .-2<cr>==", "Move line up")
-map("x", "<A-j>", ":m '>+1<cr>gv=gv", "Move selection down")
-map("x", "<A-k>", ":m '<-2<cr>gv=gv", "Move selection up")
 map("n", "J", "mzJ`z", "Join lines (keep cursor)")
 map("x", "<leader>p", [["_dP]], "Paste without yanking selection")
 map({ "n", "x" }, "<leader>d", [["_d]], "Delete without yanking")
@@ -72,6 +63,5 @@ map("i", ".", ".<c-g>u", "Undo break")
 map("n", "<leader>ur", "<cmd>set relativenumber!<cr>", "Toggle relative numbers")
 map("n", "<leader>uw", "<cmd>set wrap!<cr>", "Toggle wrap")
 
--- Terminal
 map("t", "<Esc><Esc>", [[<C-\><C-n>]], "Exit terminal mode")
 map("n", "<leader>tt", "<cmd>botright 15split | terminal<cr>i", "Terminal")
