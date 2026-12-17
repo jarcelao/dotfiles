@@ -1,34 +1,19 @@
-# AstroNvim Template
+# Neovim config
 
-**NOTE:** This is for AstroNvim v6+
+Hand-rolled, terminal-focused, no IDE features (no LSP/completion). Requires Neovim 0.12+ (uses `vim.pack`).
 
-A template for getting started with [AstroNvim](https://github.com/AstroNvim/AstroNvim)
-
-## 🛠️ Installation
-
-#### Make a backup of your current nvim and shared folder
-
-```shell
-mv ~/.config/nvim ~/.config/nvim.bak
-mv ~/.local/share/nvim ~/.local/share/nvim.bak
-mv ~/.local/state/nvim ~/.local/state/nvim.bak
-mv ~/.cache/nvim ~/.cache/nvim.bak
+```
+init.lua                 leader + requires
+lua/config/options.lua   options
+lua/config/keymaps.lua   keymaps (leader groups registered in plugins/whichkey.lua)
+lua/config/autocmds.lua  autocmds
+lua/config/plugins.lua   ordered plugin module list
+lua/plugins/*.lua        one file per plugin/group: vim.pack.add + setup
 ```
 
-#### Create a new user repository from this template
+Plugins: catppuccin, nvim-treesitter (+textobjects), mini.nvim, fzf-lua, oil, flash, gitsigns, which-key.
 
-Press the "Use this template" button above to create a new repository to store your user configuration.
+Dependencies: `git`, `fzf`, `ripgrep`, `tree-sitter-cli`, a C compiler.
 
-You can also just clone this repository directly if you do not want to track your user configuration in GitHub.
-
-#### Clone the repository
-
-```shell
-git clone https://github.com/<your_user>/<your_repository> ~/.config/nvim
-```
-
-#### Start Neovim
-
-```shell
-nvim
-```
+Update plugins with `:lua vim.pack.update()`. Pinned revisions live in `nvim-pack-lock.json`; since chezmoi
+manages this directory, run `chezmoi re-add ~/.config/nvim/nvim-pack-lock.json` after updates.

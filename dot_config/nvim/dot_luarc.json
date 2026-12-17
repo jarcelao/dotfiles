@@ -1,3 +1,7 @@
 {
+  "runtime.version": "LuaJIT",
+  "workspace.library": ["$VIMRUNTIME"],
+  "workspace.checkThirdParty": false,
+  "diagnostics.globals": ["vim"],
   "format.enable": false
 }
