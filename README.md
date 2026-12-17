@@ -38,7 +38,7 @@ On top of this, I use [starship](https://starship.rs) for a pretty prompt. Ensur
 
 Install the [neovim editor](https://neovim.io/).
 
-This repo contains a neovim configuration built on [AstroNvim](https://docs.astronvim.com/).
+This repo contains a hand-rolled configuration. See the dedicated [README](dot_config/nvim/README.md) for more details.
 
 ### Agent Harness: `grok`
 
