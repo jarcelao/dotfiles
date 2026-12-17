@@ -30,7 +30,7 @@ Install the [Rex terminal](https://www.superlogical.com/rex/docs/installation).
 
 ### Shell: `fish`
 
-Install the [fish shell](https://fishshell.com/). Set it as the login shell with `chsh`.
+Install the [fish shell](https://fishshell.com/).
 
 On top of this, I use [starship](https://starship.rs) for a pretty prompt. Ensure that this is available before applying the dotfiles.
 
@@ -65,7 +65,7 @@ These are other utilities which are helpful for my daily tasks:
 ## Notes
 
 ### Visuals
-  - My preferred Nerd Font is [OpenMono Nerd](https://openmono.com/).
+  - My preferred Nerd Font is [JetBrains Mono](https://www.nerdfonts.com).
   - My preferred color scheme is [Catppuccin Macchiato](https://github.com/catppuccin/catppuccin).
 
 ### Agent Skills
@@ -73,4 +73,3 @@ These are other utilities which are helpful for my daily tasks:
 The following are agent skills I use in my daily work. These can be installed with `pnpx skills add` or the corresponding harness plugin, if available:
 
 - [pstack](https://github.com/cursor/plugins/tree/main/pstack)
-- [mattpocock/skills](https://github.com/mattpocock/skills)
