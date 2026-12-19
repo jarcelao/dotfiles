@@ -32,10 +32,6 @@ if status is-interactive
     end
 end
 
-if command -v mise >/dev/null 2>&1
-  mise activate fish | source
-end
-
 if command -v nvim >/dev/null 2>&1
     alias n="nvim"
     set -gx EDITOR "nvim"

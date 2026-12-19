@@ -48,19 +48,18 @@ Install the [Grok Build agent harness](https://grok.com/product/build).
 
 These are other utilities which are helpful for my daily tasks:
 
-- `bat` (pretty `cat` alternative)
-- `eza` (pretty `ls` alternative)
-- `fd` (fast `find` alternative)
+- `bat` (`cat` alternative)
+- `eza` (`ls` alternative)
+- `fd` (`find` alternative)
 - `fzf` (fuzzy finder)
 - `gh` (github cli)
 - `jq` (JSON parser)
 - `lazygit` (git tui)
-- `mise` (dev env manager)
-- `pnpm` (fast js package manager)
-- `ripgrep` (fast `grep` alternative)
+- `pnpm` (js toolchain)
+- `ripgrep` (`grep` alternative)
 - `yazi` (file manager tui)
-- `uv` (python package manager)
-- `zoxide` (convenient `cd` alternative)
+- `uv` (python toolchain)
+- `zoxide` (`cd` alternative)
 
 ## Notes
 
